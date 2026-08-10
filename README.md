@@ -2,68 +2,70 @@
 
 ### Data Analyst | Business Intelligence | GenAI for Business & Decision Intelligence
 
-I transform business data into actionable insights that support better decisions, improve performance, and uncover opportunities for growth.
+I combine business experience, data analytics, and emerging AI capabilities to transform complex business data into actionable insights that support better decisions, improve performance, and uncover opportunities for growth.
 
 ---
 
 ## 🚀 About Me
 
-I'm building my career at the intersection of:
+I am a Business Intelligence and Data Analytics professional with a background in revenue operations, business performance, and management.
+
+My work sits at the intersection of:
 
 - 📊 Data Analytics
 - 💼 Business Intelligence
 - 🤖 Generative AI for Business
-- 📈 Decision Intelligence
+- 🎯 Decision Intelligence
 - 🐍 Python & Pandas
 - 🗄️ SQL
 - 📊 Power BI & DAX
-- 📗 Excel
+- 📗 Microsoft Excel
 - 🔧 Data Cleaning & Automation
 
-My focus is not just on analyzing data, but on turning analysis into **clear business decisions and measurable value**.
+My focus is not simply on analysing data, but on transforming analysis into **clear business insights, strategic recommendations, and measurable business value**.
 
 ---
 
 ## 🧠 Featured Project
 
-### AI Insight Sprint™ — Case Study #1
+### 🚀 AI Insight Sprint™ — Case Study #1
 
-**Fashion E-Commerce Business Intelligence Audit**
+**Fashion E-Commerce Executive Business Intelligence Dashboard**
 
-A business intelligence project designed to transform raw fashion e-commerce data into executive-level insights.
+An end-to-end Business Intelligence portfolio project developed using the **AI Insight Sprint™ Framework** to transform raw fashion e-commerce data into executive-level insights.
 
-**Tools & Technologies:**
+### 🔍 Key Areas
+
+- 📈 Revenue Intelligence
+- 👥 Customer Intelligence
+- 🛍️ Product Intelligence
+- 📣 Marketing Intelligence
+- 🎯 Executive Insights
+- 📊 Business Performance Analysis
+
+### 🛠️ Tools & Technologies
 
 `Power BI` `DAX` `Power Query` `Python` `Pandas` `NumPy` `Jupyter Notebook`
 
-**Key Areas:**
-
-- Revenue Intelligence
-- Customer Intelligence
-- Product Intelligence
-- Marketing Intelligence
-- Executive Insights
-- Business Performance Analysis
-
-👉 [View the full project](https://github.com/insightbyjosh/AI_Insight_Sprint_Fashion_Ecommerce)
+👉 **[View the full project](https://github.com/insightbyjosh/AI_Insight_Sprint_Fashion_Ecommerce)**
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-**Analytics & BI**
+### 📊 Analytics & Business Intelligence
 
 `Power BI` `DAX` `Excel` `Power Query`
 
-**Programming & Data**
+### 🐍 Programming & Data
 
 `Python` `Pandas` `NumPy` `SQL`
 
-**AI & Automation**
+### 🤖 AI & Automation
 
 `Generative AI` `AI Automation` `n8n`
 
-**Development & Collaboration**
+### 🔧 Development & Collaboration
 
 `Git` `GitHub` `Jupyter Notebook`
 
@@ -71,20 +73,31 @@ A business intelligence project designed to transform raw fashion e-commerce dat
 
 ## 🎯 What I'm Building
 
-I'm developing practical data and AI solutions that help organizations:
+I am developing practical data and AI solutions designed to help organisations:
 
-- Understand their business performance
-- Identify revenue opportunities
-- Improve customer intelligence
-- Automate data analysis
-- Detect data-quality issues
-- Turn complex datasets into executive insights
+- 📊 Understand business performance
+- 💰 Identify revenue opportunities
+- 👥 Improve customer intelligence
+- 🤖 Automate data analysis
+- 🔎 Detect data-quality issues
+- 📈 Discover business trends and patterns
+- 🎯 Turn complex datasets into executive insights
+- 💡 Support evidence-based decision-making
 
 ---
 
 ## 📂 Portfolio
 
-More data analytics, business intelligence, and AI-powered projects are being developed and added to this portfolio.
+This portfolio showcases practical projects in:
+
+- Data Analytics
+- Business Intelligence
+- Executive Dashboard Development
+- Data Cleaning & Transformation
+- AI-Augmented Analytics
+- Business & Decision Intelligence
+
+More projects will be added as the portfolio continues to grow.
 
 ---
 
@@ -96,4 +109,4 @@ I'm interested in opportunities involving:
 
 ---
 
-⭐ *Turning Data Into Insight. Turning Insight Into Action.*
+### ⭐ Turning Data Into Insight. Turning Insight Into Action.
